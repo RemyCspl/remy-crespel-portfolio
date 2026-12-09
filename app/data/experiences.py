@@ -1,5 +1,20 @@
 experiences = [
     {
+        "poste": "Stage - DevOps",
+        "entreprise": {
+            "nom": "Serval Concept",
+            "lieu": "Lille"
+        },
+        "date": "Novembre 2026 - Décembre 2026",
+        "duree": "1 mois",
+        "description": [
+                "Mise en place d'un pipeline CI/CD pour le déploiement automatisé d'une application web,",
+                "Création d'un script d'automatisation pour la configuration des serveurs et le déploiement de l'application,",
+            ],
+        "technologies": ["Forgejo CI/CD", "OpenBao", "Docker", "Ansible", "Semaphore","Bash", "Python", "Debian"],
+        "competences": ["Adaptabilité", "Autonomie", "Sens du détail"]
+    },    
+    {
         "poste": "Préparateur de commandes (emploi intérimaire)",
         "entreprise": {
             "nom": "Manpower, Vertbaudet",
