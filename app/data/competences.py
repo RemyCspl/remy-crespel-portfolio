@@ -27,19 +27,32 @@ competences = [
                 "Kubernetes"
             ],
             "Intégration continue": [
-                "GitLab CI/CD"
+                "GitLab CI/CD",
+                "Forgejo CI/CD",
+                "Semaphore"
             ],
             "Cloud Providers": [
-                "AWS"
+                "AWS",
+                "Azure"
             ],
-            "Administration Linux": [],
+            "Outils d'infrastructure as Code": [
+                "Ansible",
+                "Terraform"
+            ],
+            "Administrer des environements Linux": [
+                "Debian",
+                "Ubuntu",
+                "Aisance avec l’environnement système Linux",
+                "Connaissances dans les commandes de base Linux"
+            ],
             "Réseaux": [
                 "TCP/IP"
             ],
             "Gestion des répertoires distants Git": [
                 "Git",
                 "GitHub",
-                "GitLab"
+                "GitLab",
+                "Forgejo"
             ]
         }
             
