@@ -45,5 +45,7 @@ def telecharger_cv():
     path = 'files/CV_Remy_Crespel_DevOps.pdf'
     return send_file(path, as_attachment = True, download_name = 'CV_Remy_Crespel_DevOps.pdf')
 
+raise RuntimeError("TEST ROLLBACK")
+
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=5000)
